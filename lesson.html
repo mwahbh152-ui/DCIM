@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درس تعليمي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>درس تعليمي</h1>
+        <nav>
+            <a href="index.html">الرئيسية</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="content">
+            <h2>محتوى الفيديو</h2>
+            <video id="lessonVideo" width="100%" controls>
+                <source src="" type="video/mp4">
+                المتصفح لا يدعم تشغيل الفيديو
+            </video>
+        </section>
+
+        <section class="exercise">
+            <h2>تمرين تفاعلي</h2>
+            <p>ما هي لغة البرمجة التي نستخدمها لتصميم المواقع؟</p>
+            <button onclick="checkQuiz('HTML')">HTML</button>
+            <button onclick="checkQuiz('Python')">Python</button>
+            <button onclick="checkQuiz('C++')">C++</button>
+            <p id="quizFeedback"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>حقوق النشر &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
